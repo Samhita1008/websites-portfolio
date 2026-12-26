@@ -1,14 +1,4 @@
-<div align="center">
-
-<img src="./assets/banner.svg" alt="Edit Theory concept websites" width="100%" />
-
-<br/>
-
-![Sites](https://img.shields.io/badge/concept%20sites-11-6C151E?style=for-the-badge&labelColor=6C151E)
-![Stack](https://img.shields.io/badge/stack-HTML%20%C2%B7%20CSS%20%C2%B7%20JS-6C151E?style=for-the-badge&labelColor=6C151E)
-![Hosting](https://img.shields.io/badge/hosted%20on-Vercel-6C151E?style=for-the-badge&labelColor=6C151E&logo=vercel&logoColor=F5DABF)
-
-</div>
+# Concept Websites
 
 Concept websites for the kinds of local businesses [Edit Theory](https://github.com/Samhita1008) works with. Each one is a self-contained static page, built to show a business what its own site could look like. They are demos, not real client sites, and every page is labelled "Concept Demo".
 
@@ -45,11 +35,3 @@ npx serve .
 ```
 
 `vercel.json` turns on trailing slashes so each folder deploys as its own page.
-
----
-
-<div align="center">
-
-Built by **Samhita** · [Edit Theory](https://github.com/Samhita1008) · [Portfolio](https://edittheory-portfolio.vercel.app/)
-
-</div>
